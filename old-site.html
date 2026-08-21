@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- HEAD SECTION -->
+<head>
+    <!-- Basic Meta Tags -->
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>RGHS Refiners</title>
+    <meta content="Prakirna" name="author"/>
+    <meta content="RGHS Refiners - contact directory, notices, and academic resources for juniors from SSC-25 (HSC-27) alumni." name="description"/>
+    
+    <!-- OPEN GRAPH META TAGS FOR SOCIAL MEDIA SHARING -->
+    <meta property="og:title" content="RGHS Refiners - Academic Support Hub" />
+    <meta property="og:description" content="Connect for academic support, study materials, and guidance. Get help in Physics, Chemistry, Math, and more!" />
+    <meta property="og:image" content="https://www.tinyurl.com/rghsrefiners/images/Website/social-preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://www.tinyurl.com/rghsrefiners" />
+    <meta property="og:url" content="https://www.prakirnachakma.github.io/RGHS/index.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="RGHS Refiners" />
+    <meta property="og:locale" content="en_US" />
+    
+    <!-- TWITTER CARD META TAGS -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="RGHS Refiners - Academic Support Hub" />
+    <meta name="twitter:description" content="Connect for academic support, study materials, and guidance. Get help in Physics, Chemistry, Math, and more!" />
+    <meta name="twitter:image" content="https://www.tinyurl.com/rghsrefiners/images/Website/social-preview.png" />
+    <meta name="twitter:site" content="@Prakirna_Chakma" />
+    <meta name="twitter:creator" content="@Prakirna_Chakma" />
+    
+    <!-- WHATSAPP & TELEGRAM SPECIFIC -->
+    <meta property="og:image:alt" content="RGHS Refiners - Academic support platform for junior students" />
+
+    <!-- Favicon -->
+    <link href="images/Website/RGHS_Refiners_Logo_favicon.png" rel="shortcut icon" type="image/x-icon"/>
+    
+    <!-- External Stylesheets -->
+    <link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" referrerpolicy="no-referrer" rel="stylesheet">
+    <link href="style.css" rel="stylesheet"/>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="True" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+</head>
+
+<!-- BODY SECTION -->
+<body>
+    <!-- Background Canvas -->
+    <canvas id="dotmatrix"></canvas>
+    
+    <!-- HEADER SECTION -->
+    <header>
+        <nav>
+            <!-- Logo -->
+            <div class="logo">
+                <img src="images/Website/RGHS_Refiner_Logo_White.png" alt="RGHS Refiners Logo Dark" class="logo-dark">
+                <img src="images/Website/RGHS_Refiners_Logo_Black.png" alt="RGHS Refiners Logo White" class="logo-light">
+                <span>RGHS Refiners</span>
+            </div>
+            
+            <!-- Navigation Links -->
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#contacts">Contacts</a></li>
+                <li><a href="notices.html">Notices</a></li>
+                <li><a href="#resources">Resources</a></li>
+            </ul>
+            
+            <!-- Dark/Light Mode Toggle -->
+            <button id="mode-toggle">🌙</button>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        
+        <!-- INTRO SECTION -->
+        <section class="intro">
+            <h1>Welcome to RGHS Refiners</h1>
+            <p>We try to aid juniors academically by providing direct contact and resources.<br>Having trouble with your homework or understanding any topics? Feel free to join and contact our socials for 1:1 guidance <a href="index.html#contacts">now!</a></p>
+            
+            <!-- Learn More Button -->
+            <button class="startup-btn" id="startup-info-btn">
+                <i class="fas fa-info-circle"></i> Learn More About Us
+            </button>
+            <button class="expand-btn" id="expand-btn"><i class="fa-solid fa-globe"></i> <a style="color: #d78f5b;" href="https://edurefiners.vercel.app">NEW WEBSITE IS BEING DEVELOPED | CLICK TO SEE PROGRESS</a>
+            </button>
+        </section>
+
+        <!-- CONTACTS SECTION -->
+        <section class="contacts-wrapper">
+            <div class="section-divider"></div>
+            <div class="contacts" id="contacts">
+                <h2>Contact Directory</h2>
+                <p><strong>How to use:</strong> Contact any of us through our socials or join our Facebook Group to discuss anything regarding studies, homeworks, exams or anything else. Feel free to engage, we welcome everyone with open arms. Click on <b>"Show All Contacts ▼"</b> to view available bhaiyas.</p>
+                <p><strong>কীভাবে ব্যবহার করবেন:</strong> সোশ্যাল মিডিয়ার মাধ্যমে যোগাযোগ করুন অথবা আমাদের ফেসবুক গ্রুপে যোগ দিন—পড়াশোনা, হোমওয়ার্ক, পরীক্ষা বা যেকোনো কিছু নিয়ে আলোচনা করতে পারেন। নির্ভয়ে অংশ নিন, আমরা সবাইকে আন্তরিকতার সাথে স্বাগত জানাই। <b>"Show All Contacts ▼"</b> এ ক্লিক করে সব ভাইয়াদের তালিকা দেখতে পারেন। একজনকে না পেলে অন্য কাউকে চেষ্টা করতে পারেন।</p>
+            </div>
+            <!-- Contact Cards Grid -->
+        <div class="contacts-container">
+            <!-- The button -->
+          <button id="toggle-contacts" class="expand-btn">Show All Contacts ▼</button>
+            <!-- The grid that holds all contact cards -->
+         <div id="contacts-list" class="contact-grid collapsed">
+                <!-- Contact Card: Facebook Page & Group -->
+                <div class="contact-card"> 
+                    <img alt="Refiners logo" class="avatar" src="images/socials/Refiners_logo.webp"/>
+                    <h3>Facebook Page & Group</h3>
+                    <p><b>Follow our Page & Join Our Group</b></p>
+                    
+                    <!-- Basic visible contact icons -->
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/rghsrefiners" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.facebook.com/groups/rghsrefiners" target="_blank"><i class="fab fa-facebook"></i></a>
+                    </div>
+
+                    <!-- Hidden extra details -->
+                    <div class="extra-info hidden">
+                        <strong>Facebook Page and Group:</strong>
+                        <ul>
+                            <li><strong>Page:</strong><a href="https://www.facebook.com/rghsrefiners" target="_blank"><i class="fab fa-facebook"></i> RGHS Refiners</a></li>
+                            <li><strong>Group:</strong><a href="https://www.facebook.com/groups/rghsrefiners" target="_blank"><i class="fab fa-facebook"></i> RGHS Refiners community</a></li>
+                        </ul>
+                    </div>
+                    
+                    <button class="toggle-info">View More</button> 
+                </div>
+
+                <!-- Contact Card: Showherza Dey Pial -->
+                <div class="contact-card">
+                    <img alt="Showherza De Pial's Photo" class="avatar" src="images/People/Showherza_Dey_Pial.webp"/>
+                    <h3>Showherza Dey Pial</h3>
+                    <p><small>HSC-27 Dhaka College, Dhaka,<br/>GPA-5 SSC-25 RGHS</small><br/></p>
+                    <p><b>Bangla, Physics, Chemistry</b><br/><small>"সৌহার্য্য পিয়াল ভাইয়া আছে যেখানে, কোনো সাবজেক্টে ভয় নাই সেখানে। let's learn"</small></p>
+                    
+                    <!-- Basic visible contact icons -->
+                    <div class="social-links">
+                        <a href="https://wa.me/8801860889011" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=61579785872023" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=61579785872023" target="_blank"><i class="fa-brands fa-facebook-messenger"></i></a>
+                    </div>
+                    
+                    <!-- Hidden extra details -->
+                    <div class="extra-info hidden">
+                        <strong>Most Available on:</strong>
+                        <a href="https://wa.me/8801860889011" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                        
+                        <p><strong><small>"সৌহার্য্য পিয়াল ভাইয়া আছে যেখানে, কোনো সাবজেক্টে ভয় নাই সেখানে। let's learn"</small></strong></p>
+                        <p><strong>Subjects:</strong> All <br><strong>Best at:</strong> Bangla, Physics, Chemistry</p>
+                        
+                        <p><strong>Contacts:</strong></p>
+                        <ul>
+                            <li><a href="https://wa.me/8801860889011" target="_blank"><i class="fa-brands fa-whatsapp"></i> 01860889011</a></li>
+                            <li><a href="https://www.facebook.com/profile.php?id=61579785872023" target="_blank"><i class="fab fa-facebook"></i> Showherza Dey Pial</a></li>
+                        </ul>
+                    </div>
+                    
+                    <button class="toggle-info">View More</button>
+                </div>
+
+                <!-- Contact Card: Thasanul Haque Nowshad -->
+                <div class="contact-card">
+                    <img alt="Thasanul Haque Nowshad's Photo" class="avatar" src="images/People/Thasanul_Haque_Nowshad.webp"/>
+                    <h3><small>Thasanul Haque Nowshad</small></h3>
+                    <p><small>HSC-27 Rangamati Govt. College, Rangamati,<br/>GPA-5 SSC-25 RGHS</small></p>
+                    <p><b>Math(HM+GM), Biology, Chemistry</b><br>"প্রতিজ্ঞা করো যাতে জীবনে কারো পা চাটা না লাগে"</p>
+                    
+                    <!-- Basic visible contact icons -->
+                    <div class="social-links">
+                        <a href="mailto:thasanhoque05@gmail.com" target="_blank"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=61563783044142" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=61563783044142" target="_blank"><i class="fa-brands fa-facebook-messenger"></i></a>
+                        <a href="https://instagram.com/thasan_hoque/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://wa.me/8801820357085" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                    
+                    <!-- Hidden extra details -->
+                    <div class="extra-info hidden">
+                        <strong>Most Available on:</strong>
+                        <a href="https://wa.me/8801820357085" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://instagram.com/thasan_hoque/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <p><strong>"প্রতিজ্ঞা করো যাতে জীবনে কারো পা চাটা না লাগে"</strong></p>
+                        <p><strong>Subjects:</strong> All <br><strong>Best at:</strong> General Math, Biology, Chemistry</p>
+                        
+                        <p><strong>Contacts:</strong></p>
+                        <ul>
+                            <li><a href="https://www.facebook.com/profile.php?id=61563783044142" target="_blank"><i class="fa-brands fa-facebook"></i> Thasanul Hoque Noshu</a></li>
+                            <li><a href="https://wa.me/8801820357085" target="_blank"><i class="fa-brands fa-whatsapp"></i> 01820357085</a></li>
+                            <li><a href="https://instagram.com/thasan_hoque/" target="_blank"><i class="fa-brands fa-instagram"></i> thasan_hoque</a></li>
+                            <li><a href="mailto:thasanhoque05@gmail.com" target="_blank"><i class="fa-solid fa-envelope"></i> thasanhoque05@gmail.com</a></li>
+                        </ul>
+                    </div>
+                    
+                    <button class="toggle-info">View More</button>
+                </div>
+
+                <!-- Contact Card: Prakirna Chakma -->
+                <div class="contact-card">
+                    <img alt="Prakirna Chakma's Photo" class="avatar" src="images/People/Prakirna_Chakma.webp"/>
+                    <h3>Prakirna Chakma</h3>
+                    <p><small>HSC-27 Rangamati Govt. College, Rangamati,<br/>GPA-5 SSC-25 RGHS</small></p>
+                    <p><b>Chemistry, Math(HM+GM)</b><br/>"যেকোনো বিষয়ে যথাসম্ভব তোমাদের সাথে আছি।"</p>
+                    
+                    <!-- Basic visible contact icons -->
+                    <div class="social-links">
+                        <a href="mailto:contact.prakirna@gmail.com" target="_blank"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="https://facebook.com/PrakirnaChakma" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://facebook.com/PrakirnaChakma" target="_blank"><i class="fa-brands fa-facebook-messenger"></i></a>
+                        <a href="https://wa.me/8801874780729" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://x.com/Prakirna_Chakma" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://discord.com/users/dontknowwhattonamehelpbro" target="_blank"><i class="fab fa-discord"></i></a>
+                    </div>
+                    
+                    <!-- Hidden extra details -->
+                    <div class="extra-info hidden">
+                        <strong>Most Available on:</strong>
+                        <a href="https://facebook.com/PrakirnaChakma" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://wa.me/8801874780729" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://discord.com/users/dontknowwhattonamehelpbro" target="_blank"><i class="fab fa-discord"></i></a>
+                        
+                        <p><strong>"যেকোনো বিষয়ে যথাসম্ভব তোমাদের সাথে আছি।"</strong></p>
+                        <p><strong>Subjects:</strong> All <br/> <strong>Best at:</strong> Chemistry, General Math, Higher Math, টানবল/কপিকল (Physics)<br/></p>
+                        
+                        <p><strong>Contacts:</strong></p>
+                        <ul>
+                            <li><a href="mailto:contact.prakirna@gmail.com" target="_blank"><i class="fa-solid fa-envelope"></i> contact.prakirna@gmail.com</a></li>
+                            <li><a href="https://wa.me/8801874780729" target="_blank"><i class="fa-brands fa-whatsapp"></i> 01874780729</a></li>
+                            <li><a href="https://facebook.com/PrakirnaChakma" target="_blank"><i class="fa-brands fa-facebook"></i> Prakirna Chakma</a></li>
+                            <li><a href="https://discord.com/users/dontknowwhattonamehelpbro" target="_blank"><i class="fa-brands fa-discord"></i> dontknowwhattonamehelpbro</a></li>
+                            <li><a href="https://x.com/Prakirna_Chakma" target="_blank"><i class="fa-brands fa-x-twitter"></i> @Prakirna_Chakma</a></li>
+                        </ul>
+                    </div>
+                    
+                    <button class="toggle-info">View More</button>
+                </div>
+
+                <!-- Contact Card: Fahim Hossain -->
+                <div class="contact-card">
+                    <img alt="Fahim Hossain's Photo" class="avatar" src="images/People/Fahim_Hossain.webp"/>
+                    <h3>Fahim Hossain</h3>
+                    <p><small>HSC-27 Rangamati Govt. College, Rangamati,<br/>GPA-5 SSC-25 RGHS</small></p>
+                    <p><b>Chemistry, Biology, Higher Math</b><br><small>"ভাই তুই Failure না, তুই চেষ্টাই করতেসোস না। আর যদি চেষ্টা করে fail করস তাহলে Success Is loading. Be patience"</small></p>
+                    
+                    <!-- Basic visible contact icons -->
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/fahim.hossain.785722" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.facebook.com/fahim.hossain.785722" target="_blank"><i class="fa-brands fa-facebook-messenger"></i></a>
+                        <a href="https://www.instagram.com/fah.im8520/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://wa.me/8801788580208" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                    
+                    <!-- Hidden extra details -->
+                    <div class="extra-info hidden">
+                        <strong>Most Available on:</strong>
+                        <a href="https://www.facebook.com/fahim.hossain.785722" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://wa.me/8801788580208" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                        
+                        <p><strong><small>"ভাই তুই Failure না, তুই চেষ্টাই করতেসোস না। আর যদি চেষ্টা করে fail করস তাহলে Success Is loading. Be patience"</small></strong></p>
+                        <p><strong>Subjects:</strong> All except Physics <br/><strong>Best at:</strong> Chemistry, Biology, Higher Math</p>
+                        
+                        <p><strong>Contacts:</strong></p>
+                        <ul>
+                            <li><a href="https://www.facebook.com/fahim.hossain.785722" target="_blank"><i class="fab fa-facebook"></i> Fahim Hossain</a></li>
+                            <li><a href="https://wa.me/8801788580208" target="_blank"><i class="fa-brands fa-whatsapp"></i> 01788580208</a></li>
+                            <li><a href="https://www.instagram.com/fah.im8520/" target="_blank"><i class="fa-brands fa-instagram"></i> fah.im8520</a></li>
+                        </ul>
+                    </div>
+                    
+                    <button class="toggle-info">View More</button>
+                </div>
+
+                <!-- Contact Card: Nijum Chakma -->
+                <div class="contact-card">
+                    <img alt="Nijum Chakma's Photo" class="avatar" src="images/People/Nijum_Chakma.webp"/>
+                    <h3>Nijum Chakma</h3>
+                    <p><small>HSC-27 Rangamati Govt. College, Rangamati,<br/>GPA-5 SSC-25 RGHS</small></p>
+                    <p><b>Math(GM+HM), English, BGS</b><br/>"Be your own light in darkness, pain, confusion and sorrow"</p>
+                    
+                    <!-- Basic visible contact icons -->
+                    <div class="social-links">
+                        <a href="mailto:nijememperor@gmail.com " target="_blank"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="https://www.facebook.com/nijhum.nj.2024" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.facebook.com/nijhum.nj.2024" target="_blank"><i class="fa-brands fa-facebook-messenger"></i></a>
+                        <a href="https://wa.me/8801860678517" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://discord.com/users/npcsdn" target="_blank"><i class="fab fa-discord"></i></a>
+                    </div>
+                    
+                    <!-- Hidden extra details -->
+                    <div class="extra-info hidden">
+                        <strong>Most Available on:</strong>
+                        <a href="https://www.facebook.com/nijhum.nj.2024" target="_blank"><i class="fab fa-facebook"></i></a>
+                        
+                        <p><strong>"Be your own light in darkness, pain, confusion and sorrow"</strong></p>
+                        <p><strong>Subjects:</strong> All <br/><strong>Best at:</strong> General Math, Higher Math, English, BGS<br/></p>
+                        
+                        <p><strong>Contacts:</strong></p>
+                        <ul>
+                            <li><a href="https://www.facebook.com/nijhum.nj.2024" target="_blank"><i class="fa-brands fa-facebook"></i> Nijum Wangza</a></li>
+                            <li><a href="mailto:nijememperor@gmail.com" target="_blank"><i class="fa-solid fa-envelope"></i> nijememperor@gmail.com</a></li>
+                            <li><a href="https://wa.me/8801860678517" target="_blank"><i class="fa-brands fa-whatsapp"></i> 01860678517</a></li>
+                            <li><a href="https://discord.com/users/npcsdn" target="_blank"><i class="fa-brands fa-discord"></i> npcsdn</a></li>
+                        </ul>
+                    </div>
+                    
+                    <button class="toggle-info">View More</button>
+                </div>
+
+                <!-- Contact Card: Pranta Saha -->
+                <div class="contact-card">
+                    <img alt="Pranta Saha's Photo" class="avatar" src="images/People/Pranta_Saha.webp"/>
+                    <h3>Pranta Saha</h3>
+                    <p><small>HSC-27 Rangamati Govt. College, Rangamati,<br/>GPA-5 SSC-25 RGHS</small></p>
+                    <p><b>Physics, Math(GM+HM)</b><br/> "When you give your heart to work, even fate bows down"</p>
+                    
+                    <!-- Basic visible contact icons -->
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/_pran_ta_90/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://wa.me/8801629131301" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                    
+                    <!-- Hidden extra details -->
+                    <div class="extra-info hidden">
+                        <strong>Most Available on:</strong>
+                        <a href="https://www.instagram.com/_pran_ta_90/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://wa.me/8801629131301" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                        
+                        <p><strong>Subjects:</strong> All<br/><strong>Best at:</strong> Physics, Math(GM+HM)</p>
+                        
+                        <p><strong>Contacts:</strong></p>
+                        <ul>
+                            <li><a href="https://wa.me/8801629131301" target="_blank"><i class="fa-brands fa-whatsapp"></i> 01629131301</a></li>
+                            <li><a href="https://www.instagram.com/_pran_ta_90/" target="_blank"><i class="fa-brands fa-instagram"></i> _pran_ta_90</a></li>
+                        </ul>
+                    </div>
+                    
+                    <button class="toggle-info">View More</button>
+                </div>
+
+                <!-- Contact Card: Md Shamim -->
+                <div class="contact-card">
+                    <img alt="Md Shamim's Photo" class="avatar" src="images/People/Md_Shamim.webp"/>
+                    <h3>Md Shamim</h3>
+                    <p><small>HSC-27 Rangamati Govt. College, Rangamati,<br/>GPA-5 SSC-25 RGHS</small></p>
+                    <p><b>Chemistry, Math(GM+HM), Bangla(1st)</b><br/><small>"আমি তোমাদের শামীম ভাইয়া। আমি চেষ্টা করবো পারফেক্ট সমাধান দিতে। আমাদের পাশে থাকো, আমরা তোমাদের সর্বোত্তম সহায়তা করবো ইনশাআল্লাহ।"</small></p>
+                    
+                    <!-- Basic visible contact icons -->
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/profile.php?id=61561674484659#" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://wa.me/88001939006628" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                    
+                    <!-- Hidden extra details -->
+                    <div class="extra-info hidden">
+                        <strong>Most Available on:</strong>
+                        <a href="https://www.facebook.com/profile.php?id=61561674484659#" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://wa.me/88001939006628" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                        
+                        <p><strong><small>"আমি তোমাদের শামীম ভাইয়া। আমি চেষ্টা করবো পারফেক্ট সমাধান দিতে। আমাদের পাশে থাকো, আমরা তোমাদের সর্বোত্তম সহায়তা করবো ইনশাআল্লাহ।"</small></strong></p>
+                        <p><strong>Subjects:</strong> All<br/><strong>Best at:</strong> Chemistry, Math(GM+HM), physics, Bangla 1st</p>
+                        
+                        <p><strong>Contacts:</strong></p>
+                        <ul>
+                            <li><a href="hhttps://www.facebook.com/profile.php?id=61561674484659#" target="_blank"><i class="fab fa-facebook"></i> Md Shamim</a></li>
+                            <li><a href="https://wa.me/88001939006628" target="_blank"><i class="fa-brands fa-whatsapp"></i> 01939006628</a></li>
+                        </ul>
+                    </div>
+                    
+                    <button class="toggle-info">View More</button>
+                </div>
+
+                <!-- Contact Card: Janit Chakma -->
+                <div class="contact-card">
+                    <img alt="Janit Chakma's Photo" class="avatar" src="images/People/Janit_Chakma.webp"/>
+                    <h3>Janit Chakma</h3>
+                    <p><small>HSC-27 Rangamati Govt. College, Rangamati,<br/>GPA-5 SSC-25 RGHS</small></p>
+                    <p><b>Physics, Bangla</b><br/>"নিজের সর্বোচ্চ দিয়ে তোমাদের হেল্প করবো"</p>
+                    
+                    <!-- Basic visible contact icons -->
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/profile.php?id=100091963386817" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=100091963386817" target="_blank"><i class="fa-brands fa-facebook-messenger"></i></a>
+                        <a href="https://www.instagram.com/janit_ch/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://wa.me/8801866785232" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                    
+                    <!-- Hidden extra details -->
+                    <div class="extra-info hidden">
+                        <strong>Most Available on:</strong>
+                        <a href="https://www.instagram.com/janit_ch/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://wa.me/8801866785232" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                        
+                        <p><strong>"নিজের সর্বোচ্চ দিয়ে তোমাদের হেল্প করবো"</strong></p>
+                        <p><strong>Subjects:</strong> All <br/> <strong>Best at:</strong> Physics, Bangla</p>
+                        
+                        <p><strong>Contacts:</strong></p>
+                        <ul>
+                            <li><a href="https://www.instagram.com/janit_ch/" target="_blank"><i class="fa-brands fa-instagram"></i> janit_ch</a></li>
+                            <li><a href="https://www.instagram.com/janit.999/" target="_blank"><i class="fa-brands fa-instagram"></i> janit.999</a></li>
+                            <li><a href="https://wa.me/8801866785232" target="_blank"><i class="fa-brands fa-whatsapp"></i> 01866785232</a></li>
+                            <li><a href="https://www.facebook.com/profile.php?id=100091963386817" target="_blank"><i class="fa-brands fa-facebook"></i> Janit Chakma</a></li>
+                        </ul>
+                    </div>
+                    
+                    <button class="toggle-info">View More</button>
+                </div>
+
+                <!-- Contact Card: Jitu Chandra Bhowmik -->
+                <div class="contact-card">
+                    <img alt="Jitu Chandra Bhowmik's Photo" class="avatar" src="images/People/Jitu_Chandra_Bhowmik.webp"/>
+                    <h3>Jitu Chandra Bhowmik</h3>
+                    <p><small>HSC-27 Ispahani Public School and College, Chittagong,<br/>GPA-5 SSC-25 RGHS</small></p>
+                    <p><b>Physics, Chemistry, Math(GM+HM)</b><br/><small>"Your talent cannot make you succeed. But your unbridled hard working will make you succeed."</small></p>
+                    
+                    <!-- Basic visible contact icons -->
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/profile.php?id=100095218513751" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=100095218513751" target="_blank"><i class="fa-brands fa-facebook-messenger"></i></a>
+                        <a href="https://www.instagram.com/jituc.b/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                    
+                    <!-- Hidden extra details -->
+                    <div class="extra-info hidden">
+                        <strong>Most Available on:</strong>
+                        <a href="https://www.facebook.com/profile.php?id=100095218513751" target="_blank"><i class="fab fa-facebook"></i></a>
+                        
+                        <p><strong><small>"Your talent cannot make you succeed. But your unbridled hard working will make you succeed."</small></strong></p>
+                        <p><strong>Subjects:</strong> All except English <br/> <strong>Best at:</strong> Physics, Chemistry, General Math, Higher Math</p>
+                        
+                        <p><strong>Contacts:</strong></p>
+                        <ul>
+                            <li><a href="https://www.facebook.com/profile.php?id=100095218513751" target="_blank"><i class="fab fa-facebook"></i> Jcd Bhowmich</a></li>
+                            <li><a href="https://www.instagram.com/jituc.b/" target="_blank"><i class="fa-brands fa-instagram"></i> jituc.b</a></li>
+                        </ul>
+                    </div>
+                    
+                    <button class="toggle-info">View More</button>
+                </div>
+
+                <!-- Contact Card: Kornel Chakma -->
+                <div class="contact-card">
+                    <img alt="Kornel Chakma's Photo" class="avatar" src="images/People/Kornel_Chakma.webp"/>
+                    <h3>Kornel Chakma</h3>
+                    <p><small>HSC-27 Rangamati Govt. College, Rangamati,<br/>GPA-5 SSC-25 RGHS</small></p>
+                    <p><b>General Math, ICT, Chemistry</b><br/>"'Audere quaerere' যার অর্থ "জিজ্ঞাসা/প্রশ্ন করার সাহস রাখা" এটা একটা লেটিন শব্দ"</p>
+                    
+                    <!-- Basic visible contact icons -->
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/kornel.chakma.657413" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=61581454234428" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=61581454234428" target="_blank"><i class="fa-brands fa-facebook-messenger"></i></a>
+                        <a href="https://www.instagram.com/k_rnel_18/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://wa.me/8801629056140" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                    
+                    <!-- Hidden extra details -->
+                    <div class="extra-info hidden">
+                        <strong>Most Available on:</strong>
+                        <a href="https://www.facebook.com/kornel.chakma.657413" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=61581454234428" target="_blank"><i class="fab fa-facebook"></i></a>
+                        
+                        <p><strong>"'Audere quaerere' যার অর্থ "জিজ্ঞাসা/প্রশ্ন করার সাহস রাখা" এটা একটা লেটিন শব্দ"</strong></p>
+                        <p><strong>Subjects:</strong> All <br/> <strong>Best at:</strong> General Math, ICT, Chemistry<br/></p>
+                        
+                        <p><strong>Contacts:</strong></p>
+                        <ul>
+                            <li><a href="https://www.facebook.com/kornel.chakma.657413" target="_blank"><i class="fab fa-facebook"></i> Ko Ko Chakma</a></li>
+                            <li><a href="https://www.facebook.com/profile.php?id=61581454234428" target="_blank"><i class="fab fa-facebook"></i> Kornel Chakma</a></li>
+                            <li><a href="https://www.instagram.com/k_rnel_18/" target="_blank"><i class="fa-brands fa-instagram"></i> k_rnel_18</a></li>
+                            <li><a href="https://wa.me/8801629056140" target="_blank"><i class="fa-brands fa-whatsapp"></i> 01629056140</a></li>
+                        </ul>
+                    </div>
+                    
+                    <button class="toggle-info">View More</button>
+                </div>
+
+                <!-- Contact Card: Parag Roy Divya -->
+                <div class="contact-card">
+                    <img alt="Parag Roy Divya's Photo" class="avatar" src="images/People/Parag_Roy_Divya.webp"/>
+                    <h3>Parag Roy Divya</h3>
+                    <p><small>HSC-27 Rangamati Govt. College, Rangamati,<br/>GPA-5 SSC-25 RGHS</small></p>
+                    <p><b>Physics, Math(HM+GM)</b><br/>"Physics, GM, HM solver"</p>
+                    
+                    <!-- Basic visible contact icons -->
+                    <div class="social-links">
+                        <a href="https://wa.me/8801601408822" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                    
+                    <!-- Hidden extra details -->
+                    <div class="extra-info hidden">
+                        <strong>Most Available on:</strong>
+                        <a href="https://wa.me/8801601408822" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                        
+                        <p><strong>"Physics, GM, HM solver"</strong></p>
+                        <p><strong>Subjects:</strong> All <br/> <strong>Best at:</strong> Physics, General Math, Higher Math<br/></p>
+                        
+                        <p><strong>Contacts:</strong></p>
+                        <ul>
+                            <li><a href="https://wa.me/8801601408822" target="_blank"><i class="fa-brands fa-whatsapp"></i> 01601408822</a></li>
+                        </ul>
+                    </div>
+                    
+                    <button class="toggle-info">View More</button>
+                </div>
+
+                <!-- Contact Card: Zubayet Hasan Tuhin -->
+                <div class="contact-card">
+                    <img alt="Zubayet Hasan Tuhin's Photo" class="avatar" src="images/People/Zubayet_Hasan_Tuhin.webp"/>
+                    <h3>Zubayet Hasan Tuhin</h3>
+                    <p><small>HSC-27 Rangamati Govt. College, Rangamati,<br/>GPA-5 SSC-25 RGHS</small></p>
+                    <p><b>Chemistry, Math(GM+HM), Physics</b></p>
+                    
+                    <!-- Basic visible contact icons -->
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/zubayethasan.tuhin" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.facebook.com/zubayethasan.tuhin" target="_blank"><i class="fa-brands fa-facebook-messenger"></i></a>
+                        <a href="https://wa.me/8801601722705" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                    
+                    <!-- Hidden extra details -->
+                    <div class="extra-info hidden">
+                        <strong>Most Available on:</strong>
+                        <a href="https://wa.me/8801601722705" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://www.facebook.com/zubayethasan.tuhin" target="_blank"><i class="fab fa-facebook"></i></a>
+                        
+                        <p><strong>Subjects:</strong> All <br/> <strong>Best at:</strong> Chemistry, General Math. Higher Math, Physics<br/></p>
+                        
+                        <p><strong>Contacts:</strong></p>
+                        <ul>
+                            <li><a href="https://www.facebook.com/zubayethasan.tuhin" target="_blank"><i class="fab fa-facebook"></i> Zubayet Hasan Tuhin</a></li>
+                            <li><a href="https://wa.me/8801601722705" target="_blank"><i class="fa-brands fa-whatsapp"></i> 01601722705</a></li>
+                        </ul>
+                    </div>
+                    
+                    <button class="toggle-info">View More</button>
+                </div>
+            </div>
+            <!-- End Contact Cards Grid -->
+        </div>
+
+        </section>
+        <!-- End Contacts Section -->
+
+        <!-- NOTICES SECTION =-->
+        <section class="notices" id="notices">
+        <h2>Latest Notices</h2>
+        <div id="home-notice-list" class="notice-list"></div>
+
+        <div class="notice-controls">
+        <a class="download-btn" href="notices.html">View all notices →</a>
+        </div>
+        </section>
+<!-- End Notices Section -->
+
+        <!-- Section Divider -->
+        <div class="section-divider"></div>
+
+        <!-- RESOURCES SECTION -->
+        <section class="resources" id="resources">
+            <h2>Academic Resources</h2>
+            
+            <div class="resource-grid">
+                
+                <!-- Resource Card: Physics Formula Sheet -->
+                <div class="resource-card">
+                    <i class="fa fa-calculator icon"></i>
+                    <h3>GPA Calculator</h3>
+                    <p>A Calculator to quickly check your GPA</p>
+                    <a href="resources/tools/GPA_calculator_science_RGHS_Refiners.html" class="download-btn">Use Calculator</a>
+                    <a class="download-btn" download="" href="resources/tools/GPA_calculator_science_RGHS_Refiners.html"><i class="fa fa-download" aria-hidden="true"></i> Download on device</a>
+                </div>
+
+                <!-- Resource Card: Google Drive Folder -->
+                <div class="resource-card">
+                    <i class="fa fa-file-text icon"></i>
+                    <h3>SSC Test Paper</h3>
+                    <p>Shared folder with past testpapers and answers.</p>
+                    <a class="download-btn" href="https://drive.google.com/drive/folders/1LUAC53hwxEaHeV6fNCKafhPFJMkdMLNC?usp=copy" target="_blank">🔗 Open Drive</a>
+                </div>
+                
+            </div>
+        </section>
+        <!-- End Resources Section -->
+
+        <!-- Section Divider -->
+        <hr class="section-divider"/>
+
+        <!-- EXTRA RESOURCES SECTION -->
+        <section class="section" id="resources-extra">
+            <h2>📚 Resources</h2>
+            
+            <div class="resource-grid">
+                
+                <div class="resource-card">
+                    <i class="fa fa-paper-plane icon"></i>
+                    <h3>NCTB Books</h3>
+                    <p>Link to official NCTB website for NCTB Books</p>
+                    <a class="button" href="https://nctb.portal.gov.bd/site/page/d01e72b0-8ecd-4c81-bffd-c9e117b7fdad/-" target="_blank">View</a>
+                </div>
+
+                <div class="resource-card">
+                    <i class="fa-solid fa-book-bookmark icon"></i>
+                    <h3>Biology Marked Book | বায়োলজি দাগানো বই</h3>
+                    <p>Class 9-10 Biology Chapter-wise Marked Book<br>৯ম-১০ম শ্রেণীর অধ্যায়ভিত্তিক জীববিজ্ঞান দাগানো বই</p>
+                    <a class="button" href="https://drive.google.com/drive/folders/1pmo2OoQf3gyl52KpnssuR3KIeQl6KWwN">Download</a>
+                </div>
+
+                <div class="resource-card">
+                    <i class="fa fa-link icon"></i>
+                    <h3>SSC 26 Short Syllabus</h3>
+                    <p>Link to a website containing easy access to SSC 26 short syllabus</p>
+                    <a class="button" href="https://nctbbook.com/ssc-2026-short-syllabus/" target="_blank">View</a>
+                </div>
+
+                <div class="resource-card">
+                    <i class="fa fa-link icon"></i>
+                    <h3>SSC 27 Syllabus</h3>
+                    <p>Link to a website containing easy access to SSC 27 syllabus</p>
+                    <a class="button" href="https://nctbbook.com/ssc-2027-syllabus-pdf-download/" target="_blank">View</a>
+                </div>
+                
+                <div class="resource-card">
+                    <i class="fa-solid fa-book icon"></i>
+                    <h3>Blog: How to Prepare (WILL BE ADDED SOON)</h3>
+                    <p>Tips and guide for SSC prep</p>
+                    <a class="button" href="resources/blog/rghs_blog_template.html">Read</a>
+                </div>
+                
+                <div class="resource-card">
+                    <i class="fa-solid fa-book-bookmark icon"></i>
+                    <h3>HSC Biology 1st Paper Botany Marked Book</h3>
+                    <p>HSC Biology 1st Paper (Botany) Chapter-wise Marked book</p>
+                    <a class="button" href="https://drive.google.com/drive/folders/1CuATof5fUpAPVNIlNTj7e-n_0sN3sXxS?" target="_blank">View</a>
+                </div>
+
+                <div class="resource-card">
+                    <i class="fa-solid fa-book-bookmark icon"></i>
+                    <h3>HSC Biology 2nd Paper Zoology Marked Book</h3>
+                    <p>HSC Biology 2nd Paper (Zoology) Chapter-wise Marked book</p>
+                    <a class="button" href="https://drive.google.com/drive/folders/1Gtc7-UBZf8IV7Vr8uh9lluwWM8ioTRP0?" target="_blank">View</a>
+                </div>
+            </div>
+        </section>
+        <!-- End Extra Resources Section -->
+
+    </main>
+    <!-- End Main Content -->
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+    <!-- STARTUP INFO MODAL -->
+    <div class="modal" id="startup-modal">
+        <div class="modal-content">
+            
+            <!-- Modal Close Button -->
+            <span class="close-modal">×</span>
+            
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <h2><i class="fas fa-users"></i> About RGHS Refiners</h2>
+            </div>
+            
+            <!-- Modal Body -->
+            <div class="modal-body">
+                
+                <!-- Our Story Section -->
+                <div class="info-section">
+                    <h3><i class="fas fa-book-open"></i> Our Story</h3>
+                    <p>We are a group of recent graduates from Rangamati Government High School (RGHS) who achieved GPA-5 in SSC-25. Now pursuing HSC-27, we created this platform to help our junior students excel in their academic journey.</p>
+                </div>
+
+                <!-- Goals Section -->
+                <div class="info-section">
+                    <h3><i class="fa-solid fa-bullseye"></i> Our Goals</h3>
+                    <ul>
+                        <li>📚 Provide academic support to junior students</li>
+                        <li>🤝 Create a supportive learning community</li>
+                        <li>📝 Share study materials and resources</li>
+                        <li>💡 Mentor students for academic success</li>
+                        <li>🌟 Inspire excellence in education</li>
+                    </ul>
+                </div>
+
+                <!-- Team Highlights -->
+                <div class="info-section">
+                    <h3><i class="fas fa-star"></i> Team Highlights</h3>
+                    
+                    <div class="highlight-grid">
+                        <div class="highlight-card">
+                            <i class="fas fa-graduation-cap"></i>
+                            <h4>All GPA-5 Achievers</h4>
+                            <p>Every team member secured GPA-5 in SSC-25</p>
+                        </div>
+
+                        <div class="highlight-card">
+                            <i class="fas fa-school"></i>
+                            <h4>RGHS Alumni</h4>
+                            <p>Proud graduates of Rangamati Government High School</p>
+                        </div>
+
+                        <div class="highlight-card">
+                            <i class="fas fa-rocket"></i>
+                            <h4>HSC-27 Batch</h4>
+                            <p>Currently preparing for HSC examinations</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Image Gallery Section -->
+                <div class="info-section">
+                    <h3><i class="fas fa-images"></i> Gallery</h3>
+                    <div class="image-gallery">
+                        <img alt="SSC25 A+ Graduates" class="gallery-img" src="images/Website/gallery/SSC25_A+_Graduates.webp"/>
+                    </div>
+                </div>
+
+                <!-- Latest Updates -->
+                <div class="info-section">
+                    <h3><i class="fas fa-bullhorn"></i> Latest Updates</h3>
+                    
+                    <div class="update-item">
+                        <span class="update-date">August 2025</span>
+                        <p>🎉 Website officially launched! Welcome to our platform.</p>
+                    </div>
+                    
+                    <div class="update-item">
+                        <span class="update-date">July 2025</span>
+                        <p>🤝 Team formation completed with all GPA-5 achievers.</p>
+                    </div>
+                </div>
+
+                <!-- Contact CTA -->
+                <div class="info-section cta-section">
+                    <h3><i class="fas fa-handshake"></i> Ready to Connect?</h3>
+                    <p>Have questions? Need academic help? Don't hesitate to reach out!</p>
+                    <button class="cta-btn" id="contact-cta-btn">
+                        <i class="fas fa-arrow-down"></i> Contact Us Now
+                    </button>
+                </div>
+                
+            </div>
+            <!-- End Modal Body -->
+        </div>
+        <!-- End Modal Content -->
+    </div>
+    <!-- End Startup Info Modal -->
+
+</body>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2026 Prakirna Chakma - RGHS Refiners</p>
+</footer>
+
+</html>
